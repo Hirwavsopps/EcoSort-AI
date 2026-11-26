@@ -11,8 +11,6 @@ venv/
 env/
 
 # Environment variables and secrets
-.env
-.env.*
 !.env.example
 
 # Dataset and raw data
@@ -29,7 +27,6 @@ Thumbs.db
 ecosort_retraining_test.zip
 
 # IDE and assistant settings
-.vscode/
 .agents/
 .claude/
 
@@ -38,3 +35,5 @@ ecosort_retraining_test.zip
 # Old models and training checkpoints
 models/checkpoint_*.keras
 models/ecosort_mobilenetv2_v1.*
+config.bat
+node_modules

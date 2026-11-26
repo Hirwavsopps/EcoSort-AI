@@ -24,6 +24,8 @@ async def run_prediction(upload: UploadFile):
         raise HTTPException(status_code=400, detail="Uploaded file is empty.")
     try:
         from io import BytesIO
+import utils.transport
+import utils.session
         return predictor.predict(BytesIO(content))
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc))
